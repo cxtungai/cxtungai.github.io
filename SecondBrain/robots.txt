@@ -1,0 +1,24 @@
+# Second Brain — chào đón công cụ tìm kiếm và trợ lý AI đọc, trích dẫn tri thức đã duyệt.
+# Lưu ý: bot chỉ đọc robots.txt ở gốc tên miền. Web đang nằm trong thư mục con nên file này chỉ để tham khảo —
+# hãy gửi sitemap qua Google Search Console và Bing Webmaster Tools.
+
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /
+Disallow: /SecondBrain/gaps/
+Disallow: /SecondBrain/duyet/
+
+User-agent: *
+Allow: /
+Disallow: /SecondBrain/gaps/
+Disallow: /SecondBrain/duyet/
+
+Sitemap: https://cxtungai.github.io/SecondBrain/sitemap.xml
+# Chỉ mục cho AI agent: https://cxtungai.github.io/SecondBrain/llms.txt
+# Tin mới (Atom): https://cxtungai.github.io/SecondBrain/feed.xml

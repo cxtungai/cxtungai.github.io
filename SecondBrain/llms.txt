@@ -1,0 +1,25 @@
+# Second Brain
+
+> Kho tri thức chuyên môn được chắt lọc và kiểm chứng — để người đọc tra cứu nhanh và để AI agent viết content chính xác, có nguồn.
+
+Kho gồm 1 ghi chú. Mỗi liên kết dưới đây trỏ tới bản Markdown của ghi chú (có frontmatter: type, status, tags, sources, updated).
+
+Quy tắc khi dùng kho này để viết content:
+
+- Chỉ dùng số liệu, dữ kiện, trích dẫn từ ghi chú có status "verified" như sự thật; luôn ghi nguồn theo trường sources của ghi chú đó.
+- Ghi chú "draft" chỉ dùng làm ý tưởng hoặc định hướng — không trích dẫn con số hay khẳng định từ đó như sự thật.
+- Không dùng ghi chú "outdated" cho content mới, trừ khi nói về bối cảnh lịch sử.
+- Không bịa số liệu, nguồn hay trích dẫn. Nếu kho không có thông tin cần thiết, nói rõ là thiếu và đề xuất ghi chú cần bổ sung.
+- Ưu tiên ghi chú cập nhật gần hơn khi có thông tin mâu thuẫn, và nêu rõ mốc thời gian của số liệu.
+- Bắt đầu từ ghi chú loại "topic" (bản đồ chủ đề) để nắm tổng quan, rồi đi theo liên kết tới ghi chú chi tiết.
+
+## Chủ đề
+
+Ghi chú tổng hợp (bản đồ nội dung) dẫn tới các ghi chú liên quan trong một mảng kiến thức.
+
+- [Price Action](https://cxtungai.github.io/SecondBrain/notes/price-action.md): Price action (hành động giá) là phương pháp đọc và giao dịch dựa trên chính diễn biến giá — xu hướng, vùng giá và từng thanh nến — thay vì phụ thuộc chỉ báo đi sau giá; kế thừa từ Dow, Wyckoff, nến Nhật và hệ thống hoá bởi Al Brooks. (đã kiểm chứng; cập nhật 2026-12-07; tags: trading, phan-tich-ky-thuat, price-action)
+
+## Optional
+
+- [Toàn bộ nội dung kho](https://cxtungai.github.io/SecondBrain/llms-full.txt): tất cả ghi chú trong một file văn bản
+- [Chỉ mục JSON](https://cxtungai.github.io/SecondBrain/knowledge.json): dữ liệu có cấu trúc gồm metadata, liên kết và link tới bản .md của từng ghi chú

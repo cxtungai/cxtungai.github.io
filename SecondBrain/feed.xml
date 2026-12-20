@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="vi">
+  <title>Second Brain</title>
+  <subtitle>Kho tri thức chuyên môn được chắt lọc và kiểm chứng — để người đọc tra cứu nhanh và để AI agent viết content chính xác, có nguồn.</subtitle>
+  <link href="https://cxtungai.github.io/SecondBrain/feed.xml" rel="self"/>
+  <link href="https://cxtungai.github.io/SecondBrain/"/>
+  <id>https://cxtungai.github.io/SecondBrain/</id>
+  <updated>2026-12-07T00:00:00Z</updated>
+  <author><name>Second Brain</name></author>
+  <entry>
+    <title>Price Action</title>
+    <link href="https://cxtungai.github.io/SecondBrain/notes/price-action/"/>
+    <id>https://cxtungai.github.io/SecondBrain/notes/price-action/</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <summary>Price action (hành động giá) là phương pháp đọc và giao dịch dựa trên chính diễn biến giá — xu hướng, vùng giá và từng thanh nến — thay vì phụ thuộc chỉ báo đi sau giá; kế thừa từ Dow, Wyckoff, nến Nhật và hệ thống hoá bởi Al Brooks.</summary>
+  </entry>
+</feed>
