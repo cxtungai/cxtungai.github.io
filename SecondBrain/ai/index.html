@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Cho AI agent · Second Brain</title>
+<meta name="description" content="Kho tri thức chuyên môn được chắt lọc và kiểm chứng — để người đọc tra cứu nhanh và để AI agent viết content chính xác, có nguồn." />
+<link rel="canonical" href="https://cxtungai.github.io/SecondBrain/ai/" />
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+<meta name="google-site-verification" content="OvmgZBE__5S7i-tDzUOehuwXS-kotmB35wsSnqfmmJ8" />
+<meta property="og:site_name" content="Second Brain" />
+<meta property="og:title" content="Cho AI agent" />
+<meta property="og:description" content="Kho tri thức chuyên môn được chắt lọc và kiểm chứng — để người đọc tra cứu nhanh và để AI agent viết content chính xác, có nguồn." />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="vi_VN" />
+<meta property="og:url" content="https://cxtungai.github.io/SecondBrain/ai/" />
+<meta property="og:image" content="https://cxtungai.github.io/SecondBrain/assets/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Second Brain — Kho tri thức chuyên môn được chắt lọc và kiểm chứng — để người đọc tra cứu nhanh và để AI agent viết content chính xác, có nguồn." />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/SecondBrain/assets/style.css?v=20261207" />
+<link rel="icon" href="/SecondBrain/assets/favicon.svg" type="image/svg+xml" />
+<link rel="sitemap" href="/SecondBrain/sitemap.xml" />
+<link rel="alternate" type="text/plain" title="llms.txt" href="/SecondBrain/llms.txt" />
+<link rel="alternate" type="application/json" title="Knowledge index" href="/SecondBrain/knowledge.json" />
+<link rel="alternate" type="application/atom+xml" title="Second Brain — tin mới" href="/SecondBrain/feed.xml" />
+</head>
+<body>
+<header class="site-header">
+<div class="container">
+<a class="brand" href="/SecondBrain/"><span class="brand-mark" aria-hidden="true"></span>Second Brain</a>
+<nav class="site-nav" aria-label="Điều hướng chính">
+<a href="/SecondBrain/kien-thuc/">Tri thức nền</a>
+<a href="/SecondBrain/tin-tuc/">Tin tức</a>
+<a href="/SecondBrain/bai-viet/">Bài viết</a>
+<a href="/SecondBrain/tu-dien/">Từ điển</a>
+</nav>
+<form class="header-search" action="/SecondBrain/search/" method="get" role="search">
+<input type="search" name="q" placeholder="Tìm ghi chú…" aria-label="Tìm ghi chú" />
+</form>
+</div>
+</header>
+<main class="container">
+<header class="page-head">
+<h1>Kết nối AI agent</h1>
+<p class="lead">
+Second Brain xuất toàn bộ tri thức thành các file tĩnh mà mọi AI agent đều đọc được — không cần API key hay server.
+Agent làm việc trực tiếp trong thư mục dự án (Claude Code, Cursor…) có thể đọc thẳng thư mục <code>knowledge/</code> theo hướng dẫn trong <code>AGENTS.md</code>.
+</p>
+</header>
+<section class="section">
+<h2 class="section-title">Các nguồn dữ liệu</h2>
+<div class="grid">
+<div class="card endpoint">
+<strong>llms.txt — chỉ mục</strong>
+<a href="/SecondBrain/llms.txt"><code>https://cxtungai.github.io/SecondBrain/llms.txt</code></a>
+<span class="stat-line" style="margin:0">Danh sách mọi ghi chú theo loại, kèm tóm tắt, trạng thái và quy tắc sử dụng. Agent nên đọc file này đầu tiên.</span>
+</div>
+<div class="card endpoint">
+<strong>llms-full.txt — toàn bộ nội dung</strong>
+<a href="/SecondBrain/llms-full.txt"><code>https://cxtungai.github.io/SecondBrain/llms-full.txt</code></a>
+<span class="stat-line" style="margin:0">Tất cả ghi chú trong một file, phù hợp khi kho còn nhỏ hoặc agent có context lớn.</span>
+</div>
+<div class="card endpoint">
+<strong>knowledge.json — dữ liệu có cấu trúc</strong>
+<a href="/SecondBrain/knowledge.json"><code>https://cxtungai.github.io/SecondBrain/knowledge.json</code></a>
+<span class="stat-line" style="margin:0">Metadata, nguồn, liên kết, backlinks và link tới bản .md của từng ghi chú — dùng cho tool/script tự lọc theo type, status, tags rồi chỉ tải các ghi chú cần.</span>
+</div>
+<div class="card endpoint">
+<strong>notes/&lt;slug&gt;.md — từng ghi chú</strong>
+<a href="/SecondBrain/notes/price-action.md"><code>https://cxtungai.github.io/SecondBrain/notes/price-action.md</code></a>
+<span class="stat-line" style="margin:0">Markdown thuần của một ghi chú (wikilink đã đổi thành link chuẩn). Mỗi trang ghi chú đều có bản này.</span>
+</div>
+</div>
+</section>
+<section class="section">
+<h2 class="section-title">Quy tắc agent phải tuân theo</h2>
+<ul><li>Chỉ dùng số liệu, dữ kiện, trích dẫn từ ghi chú có status &quot;verified&quot; như sự thật; luôn ghi nguồn theo trường sources của ghi chú đó.</li><li>Ghi chú &quot;draft&quot; chỉ dùng làm ý tưởng hoặc định hướng — không trích dẫn con số hay khẳng định từ đó như sự thật.</li><li>Không dùng ghi chú &quot;outdated&quot; cho content mới, trừ khi nói về bối cảnh lịch sử.</li><li>Không bịa số liệu, nguồn hay trích dẫn. Nếu kho không có thông tin cần thiết, nói rõ là thiếu và đề xuất ghi chú cần bổ sung.</li><li>Ưu tiên ghi chú cập nhật gần hơn khi có thông tin mâu thuẫn, và nêu rõ mốc thời gian của số liệu.</li><li>Bắt đầu từ ghi chú loại &quot;topic&quot; (bản đồ chủ đề) để nắm tổng quan, rồi đi theo liên kết tới ghi chú chi tiết.</li></ul>
+<p class="stat-line">Sửa quy tắc trong file <code>cau-hinh.yml</code>.</p>
+</section>
+<section class="section">
+<h2 class="section-title">Prompt mẫu cho agent viết content</h2>
+<div class="copy-wrap">
+<button class="copy-btn" type="button" data-copy="#agent-prompt">Sao chép</button>
+<pre id="agent-prompt">Bạn là người viết content. Nguồn tri thức duy nhất được phép dùng cho dữ kiện là Second Brain tại:
+https://cxtungai.github.io/SecondBrain/llms.txt
+
+Quy trình:
+1. Đọc llms.txt để xem kho có những ghi chú nào.
+2. Chọn các ghi chú liên quan tới đề bài (ưu tiên ghi chú loại &quot;Chủ đề&quot; trước, rồi đi theo liên kết), đọc bản .md của chúng.
+3. Lập dàn ý dựa trên kiến thức trong kho, sau đó viết bài.
+4. Cuối bài, liệt kê các ghi chú và nguồn đã dùng.
+
+Quy tắc:
+- Chỉ dùng số liệu, dữ kiện, trích dẫn từ ghi chú có status &quot;verified&quot; như sự thật; luôn ghi nguồn theo trường sources của ghi chú đó.
+- Ghi chú &quot;draft&quot; chỉ dùng làm ý tưởng hoặc định hướng — không trích dẫn con số hay khẳng định từ đó như sự thật.
+- Không dùng ghi chú &quot;outdated&quot; cho content mới, trừ khi nói về bối cảnh lịch sử.
+- Không bịa số liệu, nguồn hay trích dẫn. Nếu kho không có thông tin cần thiết, nói rõ là thiếu và đề xuất ghi chú cần bổ sung.
+- Ưu tiên ghi chú cập nhật gần hơn khi có thông tin mâu thuẫn, và nêu rõ mốc thời gian của số liệu.
+- Bắt đầu từ ghi chú loại &quot;topic&quot; (bản đồ chủ đề) để nắm tổng quan, rồi đi theo liên kết tới ghi chú chi tiết.
+
+Đề bài: &lt;mô tả bài cần viết, kênh đăng, độ dài, giọng văn&gt;</pre>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="container">
+<span>Second Brain — kho tri thức cho người và AI agent. <a href="/SecondBrain/gioi-thieu/">Giới thiệu & quy trình biên tập</a></span>
+<span><a href="/SecondBrain/graph/">Đồ thị</a> · <a href="/SecondBrain/ai/">Cho AI</a> · <a href="/SecondBrain/llms.txt">llms.txt</a> · <a href="/SecondBrain/knowledge.json">knowledge.json</a></span>
+<small class="footer-disclaimer">Nội dung nhằm mục đích tham khảo và học tập, không phải lời khuyên đầu tư, tài chính hay chuyên môn cho trường hợp cụ thể của bạn.</small>
+</div>
+</footer>
+<script src="/SecondBrain/assets/app.js" defer></script>
+</body>
+</html>
